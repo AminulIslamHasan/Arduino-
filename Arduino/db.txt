@@ -1,0 +1,2 @@
+create database (Database name)
+use (data name) // insert to data base 
